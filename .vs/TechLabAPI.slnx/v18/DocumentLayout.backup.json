@@ -1,0 +1,139 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Nanda Adisaputra\\source\\repos\\TechLabAPI\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{443E903F-3128-4700-933C-A40FB8C990B4}|TechLabAPI\\TechLabAPI.csproj|c:\\users\\nanda adisaputra\\source\\repos\\techlabapi\\techlabapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{443E903F-3128-4700-933C-A40FB8C990B4}|TechLabAPI\\TechLabAPI.csproj|solutionrelative:techlabapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{443E903F-3128-4700-933C-A40FB8C990B4}|TechLabAPI\\TechLabAPI.csproj|c:\\users\\nanda adisaputra\\source\\repos\\techlabapi\\techlabapi\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{443E903F-3128-4700-933C-A40FB8C990B4}|TechLabAPI\\TechLabAPI.csproj|solutionrelative:techlabapi\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{443E903F-3128-4700-933C-A40FB8C990B4}|TechLabAPI\\TechLabAPI.csproj|c:\\users\\nanda adisaputra\\source\\repos\\techlabapi\\techlabapi\\controllers\\equipmentscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{443E903F-3128-4700-933C-A40FB8C990B4}|TechLabAPI\\TechLabAPI.csproj|solutionrelative:techlabapi\\controllers\\equipmentscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{443E903F-3128-4700-933C-A40FB8C990B4}|TechLabAPI\\TechLabAPI.csproj|c:\\users\\nanda adisaputra\\source\\repos\\techlabapi\\techlabapi\\models\\equipment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{443E903F-3128-4700-933C-A40FB8C990B4}|TechLabAPI\\TechLabAPI.csproj|solutionrelative:techlabapi\\models\\equipment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{443E903F-3128-4700-933C-A40FB8C990B4}|TechLabAPI\\TechLabAPI.csproj|c:\\users\\nanda adisaputra\\source\\repos\\techlabapi\\techlabapi\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{443E903F-3128-4700-933C-A40FB8C990B4}|TechLabAPI\\TechLabAPI.csproj|solutionrelative:techlabapi\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{443E903F-3128-4700-933C-A40FB8C990B4}|TechLabAPI\\TechLabAPI.csproj|c:\\users\\nanda adisaputra\\source\\repos\\techlabapi\\techlabapi\\models\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{443E903F-3128-4700-933C-A40FB8C990B4}|TechLabAPI\\TechLabAPI.csproj|solutionrelative:techlabapi\\models\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{443E903F-3128-4700-933C-A40FB8C990B4}|TechLabAPI\\TechLabAPI.csproj|c:\\users\\nanda adisaputra\\source\\repos\\techlabapi\\techlabapi\\models\\apiresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{443E903F-3128-4700-933C-A40FB8C990B4}|TechLabAPI\\TechLabAPI.csproj|solutionrelative:techlabapi\\models\\apiresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ApiResponse.cs",
+              "DocumentMoniker": "C:\\Users\\Nanda Adisaputra\\source\\repos\\TechLabAPI\\TechLabAPI\\Models\\ApiResponse.cs",
+              "RelativeDocumentMoniker": "TechLabAPI\\Models\\ApiResponse.cs",
+              "ToolTip": "C:\\Users\\Nanda Adisaputra\\source\\repos\\TechLabAPI\\TechLabAPI\\Models\\ApiResponse.cs",
+              "RelativeToolTip": "TechLabAPI\\Models\\ApiResponse.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAYwBsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-07T01:48:14.611Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Nanda Adisaputra\\source\\repos\\TechLabAPI\\TechLabAPI\\Program.cs",
+              "RelativeDocumentMoniker": "TechLabAPI\\Program.cs",
+              "ToolTip": "C:\\Users\\Nanda Adisaputra\\source\\repos\\TechLabAPI\\TechLabAPI\\Program.cs",
+              "RelativeToolTip": "TechLabAPI\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAC0AAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-07T01:31:05.444Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "EquipmentsController.cs",
+              "DocumentMoniker": "C:\\Users\\Nanda Adisaputra\\source\\repos\\TechLabAPI\\TechLabAPI\\Controllers\\EquipmentsController.cs",
+              "RelativeDocumentMoniker": "TechLabAPI\\Controllers\\EquipmentsController.cs",
+              "ToolTip": "C:\\Users\\Nanda Adisaputra\\source\\repos\\TechLabAPI\\TechLabAPI\\Controllers\\EquipmentsController.cs",
+              "RelativeToolTip": "TechLabAPI\\Controllers\\EquipmentsController.cs",
+              "ViewState": "AgIAAEgAAAAAAAAAAAAYwE8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-07T01:30:43.096Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\Nanda Adisaputra\\source\\repos\\TechLabAPI\\TechLabAPI\\Models\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "TechLabAPI\\Models\\AppDbContext.cs",
+              "ToolTip": "C:\\Users\\Nanda Adisaputra\\source\\repos\\TechLabAPI\\TechLabAPI\\Models\\AppDbContext.cs",
+              "RelativeToolTip": "TechLabAPI\\Models\\AppDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-07T01:29:16.108Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Equipment.cs",
+              "DocumentMoniker": "C:\\Users\\Nanda Adisaputra\\source\\repos\\TechLabAPI\\TechLabAPI\\Models\\Equipment.cs",
+              "RelativeDocumentMoniker": "TechLabAPI\\Models\\Equipment.cs",
+              "ToolTip": "C:\\Users\\Nanda Adisaputra\\source\\repos\\TechLabAPI\\TechLabAPI\\Models\\Equipment.cs",
+              "RelativeToolTip": "TechLabAPI\\Models\\Equipment.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAiwC4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-07T01:28:19.283Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "appsettings.Development.json",
+              "DocumentMoniker": "C:\\Users\\Nanda Adisaputra\\source\\repos\\TechLabAPI\\TechLabAPI\\appsettings.Development.json",
+              "RelativeDocumentMoniker": "TechLabAPI\\appsettings.Development.json",
+              "ToolTip": "C:\\Users\\Nanda Adisaputra\\source\\repos\\TechLabAPI\\TechLabAPI\\appsettings.Development.json",
+              "RelativeToolTip": "TechLabAPI\\appsettings.Development.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-04-07T01:25:48.26Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "C:\\Users\\Nanda Adisaputra\\source\\repos\\TechLabAPI\\TechLabAPI\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "TechLabAPI\\Properties\\launchSettings.json",
+              "ToolTip": "C:\\Users\\Nanda Adisaputra\\source\\repos\\TechLabAPI\\TechLabAPI\\Properties\\launchSettings.json",
+              "RelativeToolTip": "TechLabAPI\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-04-07T01:16:45.969Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
